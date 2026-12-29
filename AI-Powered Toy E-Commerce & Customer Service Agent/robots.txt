@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /ai_backend/
+Disallow: /php/
+Disallow: /vendor/
+Disallow: /.env
+Disallow: /migrations.sql
+
+Allow: /
